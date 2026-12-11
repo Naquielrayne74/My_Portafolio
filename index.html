@@ -1,420 +1,355 @@
 <!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Nahun Martínez | Portafolio</title>
-    <link rel="icon" type="image/png" href="images/coco.webp" />
-    <link rel="stylesheet" href="styles.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-    />
-  </head>
-  <body>
-    <!-- ============================================================
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nahun Martínez | Portafolio</title>
+  <link rel="icon" type="image/png" href="images/coco.webp" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+
+<body>
+  <!-- ============================================================
          1. HEADER
          ============================================================ -->
-    <header class="header">
-      <div class="logo">
-        <img src="images/nahun-logo.webp" alt="Nahun Martínez Logo" />
-      </div>
-
-      <nav class="navbar">
-        <a href="#inicio" data-es="Inicio" data-en="Home">Inicio</a>
-        <a href="#sobre-mi" data-es="Sobre mí" data-en="About me">Sobre mí</a>
-        <a href="#proyectos" data-es="Proyectos" data-en="Projects"
-          >Proyectos</a
-        >
-        <a href="#certificados" data-es="Certificados" data-en="Certificates"
-          >Certificados</a
-        >
-        <a
-          href="#recomendaciones"
-          data-es="Recomendaciones"
-          data-en="Recommendations"
-        >
-          Recomendaciones
-        </a>
-        <a href="#habilidades" data-es="Habilidades" data-en="Skills"
-          >Habilidades</a
-        >
-        <a href="#contactos" data-es="Contacto" data-en="Contact">Contacto</a>
-
-        <!-- Switch de idioma -->
-        <div class="lang-switch-pro" id="btnIdioma">
-          <div class="switch-track">
-            <div class="led"></div>
-            <div class="switch-thumb"></div>
-            <span class="label es">ES</span>
-            <span class="label en">EN</span>
-          </div>
-        </div>
-      </nav>
-    </header>
-
-    <!-- TOAST VOLVER ARRIBA -->
-    <div class="nav-toast" id="navToast">
-      <i class="fa-solid fa-arrow-up"></i>
-      <span data-es="Volver al inicio" data-en="Back to top"
-        >Volver al inicio</span
-      >
+  <header class="header">
+    <div class="logo">
+      <img src="images/nahun-logo.webp" alt="Nahun Martínez Logo" />
     </div>
 
-    <!-- ============================================================
+    <nav class="navbar">
+      <a href="#inicio" data-es="Inicio" data-en="Home">Inicio</a>
+      <a href="#sobre-mi" data-es="Sobre mí" data-en="About me">Sobre mí</a>
+      <a href="#proyectos" data-es="Proyectos" data-en="Projects">Proyectos</a>
+      <a href="#certificados" data-es="Certificados" data-en="Certificates">Certificados</a>
+      <a href="#recomendaciones" data-es="Recomendaciones" data-en="Recommendations">
+        Recomendaciones
+      </a>
+      <a href="#habilidades" data-es="Habilidades" data-en="Skills">Habilidades</a>
+      <a href="#contactos" data-es="Contacto" data-en="Contact">Contacto</a>
+
+      <!-- Switch de idioma -->
+      <div class="lang-switch-pro" id="btnIdioma">
+        <div class="switch-track">
+          <div class="led"></div>
+          <div class="switch-thumb"></div>
+          <span class="label es">ES</span>
+          <span class="label en">EN</span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- TOAST VOLVER ARRIBA -->
+  <div class="nav-toast" id="navToast">
+    <i class="fa-solid fa-arrow-up"></i>
+    <span data-es="Volver al inicio" data-en="Back to top">Volver al inicio</span>
+  </div>
+
+  <!-- ============================================================
          2. HERO
          ============================================================ -->
-    <section class="hero" id="inicio">
-      <div class="hero-image">
-        <div class="image-card">
-          <img src="images/router.webp" alt="router" />
-        </div>
-      </div>
-
-      <div class="hero-content">
-        <h1>Nahun Martínez</h1>
-
-        <h2
-          data-es="Estudiante de Ingeniería en Sistemas y <span>Redes Informáticas</span>"
-          data-en="Systems Engineering Student and <span>Computer Networks</span>"
-        >
-          Estudiante de Ingeniería en Sistemas y <span>Redes Informáticas</span>
-        </h2>
-
-        <!-- Contactos (solo los íconos sociales, el id="contacto" va en el footer) -->
-        <div class="social-section" id="contactos">
-          <h3 class="social-title" data-es="Contactos" data-en="Contact">
-            Contactos
-          </h3>
-
-          <div class="social-links">
-            <a href="https://github.com/Naquielrayne74" target="_blank">
-              <i class="fa-brands fa-github"></i>
-            </a>
-            <a
-              href="https://www.linkedin.com/in/nahun-martinez-a95b923b5/"
-              target="_blank"
-            >
-              <i class="fa-brands fa-linkedin-in"></i>
-            </a>
-            <a href="#" id="btnAbrirFormHero">
-              <i class="fa-solid fa-envelope"></i>
-            </a>
-            <a
-              href="https://www.facebook.com/share/1B7gFWPcFo/"
-              target="_blank"
-            >
-              <i class="fa-brands fa-facebook-f"></i>
-            </a>
-          </div>
-        </div>
-
-        <div class="line"></div>
-
-        <!-- Tarjeta de áreas -->
-        <div class="areas-card">
-          <div class="arrow-circle">
-            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-          </div>
-
-          <div class="areas-list">
-            <button class="area-btn">
-              <span
-                class="typing"
-                data-es="Jr. Robótica"
-                data-en="Jr. Robotics"
-              ></span>
-            </button>
-            <button class="area-btn">
-              <span
-                class="typing"
-                data-es="Jr. Redes"
-                data-en="Jr. Networks"
-              ></span>
-            </button>
-            <button class="area-btn">
-              <span
-                class="typing"
-                data-es="Jr. BackEnd"
-                data-en="Jr. Backend"
-              ></span>
-            </button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         3. SOBRE MÍ
-         ============================================================ -->
-    <section class="about" id="sobre-mi">
-      <!-- Columna izquierda: tarjeta router -->
-      <div class="router-card-wrap">
-        <div class="rc-led-row">
-          <div class="rc-led green"></div>
-          <div class="rc-led cyan"></div>
-          <div class="rc-led amber"></div>
-          <div class="rc-led off"></div>
-          <span class="rc-led-labels"
-            >SYS &nbsp; LAN &nbsp; WAN &nbsp; PWR</span
-          >
-        </div>
-
-        <div class="rc-photo-frame">
-          <div class="rc-scan-line"></div>
-          <img src="images/Nahun.webp" alt="Foto de Nahun" class="rc-photo" />
-        </div>
-
-        <div class="rc-bottom">
-          <a href="CV/Nahun-Martinez-CV.pdf" class="rc-cv-btn" download>
-            <span class="rc-cv-icon">
-              <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </span>
-            <span data-es="Descarga CV" data-en="Download CV">Descarga CV</span>
-          </a>
-
-          <div class="rc-port-row">
-            <div class="rc-port teal"></div>
-            <div class="rc-port cyan-p"></div>
-            <div class="rc-port amber-p"></div>
-            <div class="rc-port dark-p"></div>
-            <div class="rc-port orange-p"></div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Columna derecha: texto -->
-      <div class="about-text">
-        <div class="rc-section-tag">
-          <span>about.me</span>
-        </div>
-
-        <h2 data-es="Sobre mí" data-en="About me">Sobre mí</h2>
-        <div class="underline"></div>
-
-        <h3>Nahun Ezequiel Martínez Argueta</h3>
-
-        <p
-          data-es="Desarrollador en formación con un enfoque técnico equilibrado entre la lógica de servidor y la gestión de datos. Mi perfil se caracteriza por una mentalidad de resolución de problemas (troubleshooting) trasladada al código, con especial interés en la eficiencia del sistema y la arquitectura de software."
-          data-en="Developer in training with a balanced technical approach between server-side logic and data management. My profile is characterized by a problem-solving mindset (troubleshooting) applied to code, with a strong interest in system efficiency and software architecture."
-        >
-          Desarrollador en formación con un enfoque técnico equilibrado entre la
-          lógica de servidor y la gestión de datos. Mi perfil se caracteriza por
-          una mentalidad de resolución de problemas (troubleshooting) trasladada
-          al código, con especial interés en la eficiencia del sistema y la
-          arquitectura de software.
-        </p>
-
-        <div class="rc-stats">
-          <div class="rc-stat-block">
-            <span class="rc-stat-label" data-es="Enfoque" data-en="Focus"
-              >Enfoque</span
-            >
-            <span
-              class="rc-stat-value"
-              data-es="Backend &amp; Redes"
-              data-en="Backend &amp; Networks"
-              >Backend &amp; Redes</span
-            >
-          </div>
-          <div class="rc-stat-block">
-            <span class="rc-stat-label" data-es="Estado" data-en="Status"
-              >Estado</span
-            >
-            <span class="rc-stat-value" data-es="Disponible" data-en="Available"
-              >Disponible</span
-            >
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         4. PROYECTOS
-         ============================================================ -->
-    <section class="projects" id="proyectos">
-      <h2 data-es="Proyectos" data-en="Projects">Proyectos</h2>
-
-      <div class="projects-container">
-        <a
-          href="proyectos/consolexpress/consolexpress.html"
-          class="project-card"
-        >
-          <img src="images/consolexpress1.webp" alt="ConsoleXpress" />
-          <div class="project-info">
-            <h3>ConsoleXpress</h3>
-            <p
-              data-es="Aplicación de venta de consolas desarrollada con enfoque en backend."
-              data-en="Console sales application focused on backend development."
-            >
-              Aplicación de venta de consolas desarrollada con enfoque en
-              backend.
-            </p>
-          </div>
-        </a>
-
-        <a href="proyectos/redes/redes.html" class="project-card">
-          <img src="images/redes1.webp" alt="Redes" />
-          <div class="project-info">
-            <h3>Redes</h3>
-            <p
-              data-es="Proyectos de configuración y simulación de redes en entornos reales."
-              data-en="Network configuration and simulation projects."
-            >
-              Proyectos de configuración y simulación de redes en entornos
-              reales.
-            </p>
-          </div>
-        </a>
-
-        <a href="proyectos/veganimo/veganimo.html" class="project-card">
-          <img src="images/veganimo1.webp" alt="Veganimo" />
-          <div class="project-info">
-            <h3>Veganimo</h3>
-            <p
-              data-es="Aplicación enfocada en nutrición y recetas saludables."
-              data-en="Application focused on nutrition and healthy recipes."
-            >
-              Aplicación enfocada en nutrición y recetas saludables.
-            </p>
-          </div>
-        </a>
-      </div>
-    </section>
-
-    <!-- ============================================================
-     CERTIFICADOS
-     ============================================================ -->
-    <section class="certs" id="certificados">
-      <div class="certs-inner">
-        <div class="certs-header">
-          <div class="certs-title-box">
-            <h2 data-es="Certificados" data-en="Certificates">Certificados</h2>
-          </div>
-        </div>
-
-        <div class="certs-grid">
-          <!-- Certificado 1: Fundamentos de Redes -->
-          <div
-            class="cert-device"
-            data-cert-src="images/fundamentos_redes.webp"
-            data-cert-label="FUNDAMENTOS DE REDES"
-          >
-            <div class="cert-device-top">
-              <span class="cd-brand">CERT-MODULE / NET-FUNDAMENTALS</span>
-              <div class="cd-leds">
-                <div class="cd-led cdg"></div>
-                <div class="cd-led cdc"></div>
-                <div class="cd-led cdo"></div>
-              </div>
-            </div>
-            <div class="cert-img-frame">
-              <div class="cert-scan-line"></div>
-              <img
-                src="images/fundamentos_redes.webp"
-                alt="Fundamentos de Redes"
-              />
-              <div class="cert-overlay">
-                <div class="cert-overlay-btn">
-                  <i class="fa-solid fa-expand"></i> VER CERTIFICADO
-                </div>
-              </div>
-            </div>
-            <div class="cert-device-bottom">
-              <div class="cert-ports">
-                <div class="cp ct"></div>
-                <div class="cp cc"></div>
-                <div class="cp ct"></div>
-                <div class="cp ca"></div>
-                <div class="cp cd"></div>
-              </div>
-              <p
-                class="cert-name"
-                data-es="Fundamentos de Redes"
-                data-en="Network Fundamentals"
-              >
-                Fundamentos de Redes
-              </p>
-              <div class="cert-meta">
-                <span class="cert-badge">NETWORKING</span>
-                <span class="cert-badge">2024</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Certificado 2: Introducción a Redes -->
-          <div
-            class="cert-device"
-            data-cert-src="images/introduccion_redes.webp"
-            data-cert-label="INTRODUCCIÓN A REDES"
-          >
-            <div class="cert-device-top">
-              <span class="cd-brand">CERT-MODULE / NET-INTRODUCTION</span>
-              <div class="cd-leds">
-                <div class="cd-led cdg"></div>
-                <div class="cd-led cdc"></div>
-                <div class="cd-led cdo"></div>
-              </div>
-            </div>
-            <div class="cert-img-frame">
-              <div class="cert-scan-line"></div>
-              <img
-                src="images/introduccion_redes.webp"
-                alt="Introducción a Redes"
-              />
-              <div class="cert-overlay">
-                <div class="cert-overlay-btn">
-                  <i class="fa-solid fa-expand"></i> VER CERTIFICADO
-                </div>
-              </div>
-            </div>
-            <div class="cert-device-bottom">
-              <div class="cert-ports">
-                <div class="cp ct"></div>
-                <div class="cp cc"></div>
-                <div class="cp ct"></div>
-                <div class="cp ca"></div>
-                <div class="cp cd"></div>
-              </div>
-              <p
-                class="cert-name"
-                data-es="Introducción a Redes"
-                data-en="Introduction to Networks"
-              >
-                Introducción a Redes
-              </p>
-              <div class="cert-meta">
-                <span class="cert-badge">NETWORKING</span>
-                <span class="cert-badge">2024</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- MODAL — justo antes de los scripts -->
-    <div class="cert-modal" id="certModal">
-      <div class="cert-modal-inner">
-        <div class="cert-modal-top">
-          <span id="certModalLabel">CERT-VIEWER</span>
-          <div class="cert-modal-close" id="certModalClose">
-            <i class="fa-solid fa-xmark"></i>
-          </div>
-        </div>
-        <img id="certModalImg" src="" alt="Certificado" />
+  <section class="hero" id="inicio">
+    <div class="hero-image">
+      <div class="image-card">
+        <img src="images/router.webp" alt="router" />
       </div>
     </div>
 
-    <!-- ============================================================
+    <div class="hero-content">
+      <h1>Nahun Martínez</h1>
+
+      <h2 data-es="Estudiante de Ingeniería en Sistemas y <span>Redes Informáticas</span>"
+        data-en="Systems Engineering Student and <span>Computer Networks</span>">
+        Estudiante de Ingeniería en Sistemas y <span>Redes Informáticas</span>
+      </h2>
+
+      <!-- Contactos (solo los íconos sociales, el id="contacto" va en el footer) -->
+      <div class="social-section" id="contactos">
+        <h3 class="social-title" data-es="Contactos" data-en="Contact">
+          Contactos
+        </h3>
+
+        <div class="social-links">
+          <a href="https://github.com/Naquielrayne74" target="_blank">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/nahun-martinez-a95b923b5/" target="_blank">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="#" id="btnAbrirFormHero">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+          <a href="https://www.facebook.com/share/1B7gFWPcFo/" target="_blank">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="line"></div>
+
+      <!-- Tarjeta de áreas -->
+      <div class="areas-card">
+        <div class="arrow-circle">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </div>
+
+        <div class="areas-list">
+          <button class="area-btn">
+            <span class="typing" data-es="Jr. Robótica" data-en="Jr. Robotics"></span>
+          </button>
+          <button class="area-btn">
+            <span class="typing" data-es="Jr. Redes" data-en="Jr. Networks"></span>
+          </button>
+          <button class="area-btn">
+            <span class="typing" data-es="Jr. BackEnd" data-en="Jr. Backend"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+         3. SOBRE MÍ
+         ============================================================ -->
+  <section class="about" id="sobre-mi">
+    <!-- Columna izquierda: tarjeta router -->
+    <div class="router-card-wrap">
+      <div class="rc-led-row">
+        <div class="rc-led green"></div>
+        <div class="rc-led cyan"></div>
+        <div class="rc-led amber"></div>
+        <div class="rc-led off"></div>
+        <span class="rc-led-labels">SYS &nbsp; LAN &nbsp; WAN &nbsp; PWR</span>
+      </div>
+
+      <div class="rc-photo-frame">
+        <div class="rc-scan-line"></div>
+        <img src="images/Nahun.webp" alt="Foto de Nahun" class="rc-photo" />
+      </div>
+
+      <div class="rc-bottom">
+        <a href="CV/Nahun-Martinez-CV.pdf" class="rc-cv-btn" download>
+          <span class="rc-cv-icon">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </span>
+          <span data-es="Descarga CV" data-en="Download CV">Descarga CV</span>
+        </a>
+
+        <div class="rc-port-row">
+          <div class="rc-port teal"></div>
+          <div class="rc-port cyan-p"></div>
+          <div class="rc-port amber-p"></div>
+          <div class="rc-port dark-p"></div>
+          <div class="rc-port orange-p"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Columna derecha: texto -->
+    <div class="about-text">
+      <div class="rc-section-tag">
+        <span>about.me</span>
+      </div>
+
+      <h2 data-es="Sobre mí" data-en="About me">Sobre mí</h2>
+      <div class="underline"></div>
+
+      <h3 style="font-family: 'Nunito'">Nahun Ezequiel Martínez Argueta</h3>
+
+      <p data-es="Desarrollador en formación con un enfoque técnico equilibrado entre la lógica de servidor y la gestión de datos. Mi perfil se caracteriza por una mentalidad de resolución de problemas (troubleshooting) trasladada al código, con especial interés en la eficiencia del sistema y la arquitectura de software."
+        data-en="Developer in training with a balanced technical approach between server-side logic and data management. My profile is characterized by a problem-solving mindset (troubleshooting) applied to code, with a strong interest in system efficiency and software architecture.">
+        Desarrollador en formación con un enfoque técnico equilibrado entre la
+        lógica de servidor y la gestión de datos. Mi perfil se caracteriza por
+        una mentalidad de resolución de problemas (troubleshooting) trasladada
+        al código, con especial interés en la eficiencia del sistema y la
+        arquitectura de software.
+      </p>
+
+      <div class="rc-stats">
+        <div class="rc-stat-block">
+          <span class="rc-stat-label" data-es="Enfoque" data-en="Focus">Enfoque</span>
+          <span class="rc-stat-value" data-es="Backend &amp; Redes" data-en="Backend &amp; Networks">Backend &amp;
+            Redes</span>
+        </div>
+        <div class="rc-stat-block">
+          <span class="rc-stat-label" data-es="Estado" data-en="Status">Estado</span>
+          <span class="rc-stat-value" data-es="Disponible" data-en="Available">Disponible</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+         4. PROYECTOS
+         ============================================================ -->
+  <section class="projects" id="proyectos">
+    <h2 data-es="Proyectos" data-en="Projects">Proyectos</h2>
+
+    <div class="projects-container">
+
+      <a href="proyectos/sviaje/sviaje.html" class="project-card">
+        <img src="proyectos/sviaje/splash-sviaje.png" alt="SViaje" />
+        <div class="project-info">
+          <h3>SViaje</h3>
+          <p data-es="Aplicación de venta de consolas desarrollada con enfoque en backend."
+            data-en="Console sales application focused on backend development.">
+            Aplicación de venta de consolas desarrollada con enfoque en
+            backend.
+          </p>
+        </div>
+      </a>
+
+
+      <a href="proyectos/consolexpress/consolexpress.html" class="project-card">
+        <img src="images/consolexpress1.webp" alt="ConsoleXpress" />
+        <div class="project-info">
+          <h3>ConsoleXpress</h3>
+          <p data-es="Aplicación de venta de consolas desarrollada con enfoque en backend."
+            data-en="Console sales application focused on backend development.">
+            Aplicación de venta de consolas desarrollada con enfoque en
+            backend.
+          </p>
+        </div>
+      </a>
+
+      <a href="proyectos/redes/redes.html" class="project-card">
+        <img src="images/redes1.webp" alt="Redes" />
+        <div class="project-info">
+          <h3>Redes</h3>
+          <p data-es="Proyectos de configuración y simulación de redes en entornos reales."
+            data-en="Network configuration and simulation projects.">
+            Proyectos de configuración y simulación de redes en entornos
+            reales.
+          </p>
+        </div>
+      </a>
+
+      <a href="proyectos/veganimo/veganimo.html" class="project-card">
+        <img src="images/veganimo1.webp" alt="Veganimo" />
+        <div class="project-info">
+          <h3>Veganimo</h3>
+          <p data-es="Aplicación enfocada en nutrición y recetas saludables."
+            data-en="Application focused on nutrition and healthy recipes.">
+            Aplicación enfocada en nutrición y recetas saludables.
+          </p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============================================================
+     CERTIFICADOS
+     ============================================================ -->
+  <section class="certs" id="certificados">
+    <div class="certs-inner">
+      <div class="certs-header">
+        <div class="certs-title-box">
+          <h2 data-es="Certificados" data-en="Certificates">Certificados</h2>
+        </div>
+      </div>
+
+      <div class="certs-grid">
+        <!-- Certificado 1: Fundamentos de Redes -->
+        <div class="cert-device" data-cert-src="images/fundamentos_redes.webp" data-cert-label="FUNDAMENTOS DE REDES">
+          <div class="cert-device-top">
+            <span class="cd-brand">CERT-MODULE / NET-FUNDAMENTALS</span>
+            <div class="cd-leds">
+              <div class="cd-led cdg"></div>
+              <div class="cd-led cdc"></div>
+              <div class="cd-led cdo"></div>
+            </div>
+          </div>
+          <div class="cert-img-frame">
+            <div class="cert-scan-line"></div>
+            <img src="images/fundamentos_redes.webp" alt="Fundamentos de Redes" />
+            <div class="cert-overlay">
+              <div class="cert-overlay-btn">
+                <i class="fa-solid fa-expand"></i> VER CERTIFICADO
+              </div>
+            </div>
+          </div>
+          <div class="cert-device-bottom">
+            <div class="cert-ports">
+              <div class="cp ct"></div>
+              <div class="cp cc"></div>
+              <div class="cp ct"></div>
+              <div class="cp ca"></div>
+              <div class="cp cd"></div>
+            </div>
+            <p class="cert-name" data-es="Fundamentos de Redes" data-en="Network Fundamentals">
+              Fundamentos de Redes
+            </p>
+            <div class="cert-meta">
+              <span class="cert-badge">NETWORKING</span>
+              <span class="cert-badge">2024</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certificado 2: Introducción a Redes -->
+        <div class="cert-device" data-cert-src="images/introduccion_redes.webp" data-cert-label="INTRODUCCIÓN A REDES">
+          <div class="cert-device-top">
+            <span class="cd-brand">CERT-MODULE / NET-INTRODUCTION</span>
+            <div class="cd-leds">
+              <div class="cd-led cdg"></div>
+              <div class="cd-led cdc"></div>
+              <div class="cd-led cdo"></div>
+            </div>
+          </div>
+          <div class="cert-img-frame">
+            <div class="cert-scan-line"></div>
+            <img src="images/introduccion_redes.webp" alt="Introducción a Redes" />
+            <div class="cert-overlay">
+              <div class="cert-overlay-btn">
+                <i class="fa-solid fa-expand"></i> VER CERTIFICADO
+              </div>
+            </div>
+          </div>
+          <div class="cert-device-bottom">
+            <div class="cert-ports">
+              <div class="cp ct"></div>
+              <div class="cp cc"></div>
+              <div class="cp ct"></div>
+              <div class="cp ca"></div>
+              <div class="cp cd"></div>
+            </div>
+            <p class="cert-name" data-es="Introducción a Redes" data-en="Introduction to Networks">
+              Introducción a Redes
+            </p>
+            <div class="cert-meta">
+              <span class="cert-badge">NETWORKING</span>
+              <span class="cert-badge">2024</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL — justo antes de los scripts -->
+  <div class="cert-modal" id="certModal">
+    <div class="cert-modal-inner">
+      <div class="cert-modal-top">
+        <span id="certModalLabel">CERT-VIEWER</span>
+        <div class="cert-modal-close" id="certModalClose">
+          <i class="fa-solid fa-xmark"></i>
+        </div>
+      </div>
+      <img id="certModalImg" src="" alt="Certificado" />
+    </div>
+  </div>
+
+  <!-- ============================================================
      RECOMENDACIONES
      ============================================================ -->
-    <section class="recommendations" id="recomendaciones">
-      <div class="recommendations-header">
-        <div class="recommendations-title-box">
-          <h2 data-es="Recomendaciones" data-en="Recommendations">
-            Recomendaciones
-          </h2>
+  <section class="recommendations" id="recomendaciones">
+    <div class="certs-inner">
+      <div class="certs-header">
+        <div class="certs-title-box">
+          <h2 data-es="Recomendaciones" data-en="Recommendations">Recomendaciones</h2>
         </div>
       </div>
 
@@ -434,42 +369,31 @@
             <img src="images/ovidio.webp" alt="José Ovidio Ramos" />
             <div class="recommendation-info">
               <h3>José Ovidio Ramos</h3>
-              <span
-                data-es="Vicedecano de la Facultad de Ciencia y Tecnología"
-                data-en="Vice Dean of the Faculty of Science and Technology"
-              >
+              <span data-es="Vicedecano de la Facultad de Ciencia y Tecnología"
+                data-en="Vice Dean of the Faculty of Science and Technology">
                 Vicedecano de la Facultad de Ciencia y Tecnología
               </span>
-              <small
-                data-es="Universidad Gerardo Barrios"
-                data-en="Gerardo Barrios University"
-              >
+              <small data-es="Universidad Gerardo Barrios" data-en="Gerardo Barrios University">
                 Universidad Gerardo Barrios
               </small>
             </div>
           </div>
 
           <div class="recommendation-text">
-            <p
-              data-es='"Es un honor recomendar a Nahun Martínez, a quien tuve la oportunidad de conocer desde el inicio de su formación universitaria."'
-              data-en='"It is an honor to recommend Nahun Martínez, whom I had the opportunity to meet from the very beginning of his university education."'
-            >
+            <p data-es='"Es un honor recomendar a Nahun Martínez, a quien tuve la oportunidad de conocer desde el inicio de su formación universitaria."'
+              data-en='"It is an honor to recommend Nahun Martínez, whom I had the opportunity to meet from the very beginning of his university education."'>
               "Es un honor recomendar a Nahun Martínez, a quien tuve la
               oportunidad de conocer desde el inicio de su formación
               universitaria."
             </p>
-            <p
-              data-es='"Ha destacado por su responsabilidad, compromiso constante, trabajo en equipo y disposición para colaborar en cada proyecto académico."'
-              data-en='"He has stood out for his responsibility, constant commitment, teamwork, and willingness to collaborate on every academic project."'
-            >
+            <p data-es='"Ha destacado por su responsabilidad, compromiso constante, trabajo en equipo y disposición para colaborar en cada proyecto académico."'
+              data-en='"He has stood out for his responsibility, constant commitment, teamwork, and willingness to collaborate on every academic project."'>
               "Ha destacado por su responsabilidad, compromiso constante,
               trabajo en equipo y disposición para colaborar en cada proyecto
               académico."
             </p>
-            <p
-              data-es='"Además, demuestra interés y dedicación en áreas como robótica, redes informáticas y desarrollo backend, fortaleciendo continuamente sus conocimientos y habilidades."'
-              data-en='"He also shows interest and dedication in areas such as robotics, computer networks, and backend development, continuously strengthening his knowledge and skills."'
-            >
+            <p data-es='"Además, demuestra interés y dedicación en áreas como robótica, redes informáticas y desarrollo backend, fortaleciendo continuamente sus conocimientos y habilidades."'
+              data-en='"He also shows interest and dedication in areas such as robotics, computer networks, and backend development, continuously strengthening his knowledge and skills."'>
               "Además, demuestra interés y dedicación en áreas como robótica,
               redes informáticas y desarrollo backend, fortaleciendo
               continuamente sus conocimientos y habilidades."
@@ -477,18 +401,10 @@
           </div>
 
           <div class="recommendation-footer">
-            <span
-              class="recommendation-badge"
-              data-es="REFERENCIA ACADÉMICA"
-              data-en="ACADEMIC REFERENCE"
-            >
+            <span class="recommendation-badge" data-es="REFERENCIA ACADÉMICA" data-en="ACADEMIC REFERENCE">
               ACADEMIC REFERENCE
             </span>
-            <span
-              class="recommendation-badge"
-              data-es="VERIFICADO"
-              data-en="VERIFIED"
-            >
+            <span class="recommendation-badge" data-es="VERIFICADO" data-en="VERIFIED">
               VERIFIED
             </span>
           </div>
@@ -506,48 +422,33 @@
           </div>
 
           <div class="recommendation-profile">
-            <img
-              src="images/alcir.webp"
-              alt="Alcir Gustavo Quintanilla Rodríguez"
-            />
+            <img src="images/alcir.webp" alt="Alcir Gustavo Quintanilla Rodríguez" />
             <div class="recommendation-info">
               <h3>Alcir Quintanilla</h3>
-              <span
-                data-es="Ingeniero y Docente Universitario"
-                data-en="Engineer and University Professor"
-              >
+              <span data-es="Ingeniero y Docente Universitario" data-en="Engineer and University Professor">
                 Ingeniero y Docente Universitario
               </span>
-              <small
-                data-es="Universidad Gerardo Barrios"
-                data-en="Gerardo Barrios University"
-              >
+              <small data-es="Universidad Gerardo Barrios" data-en="Gerardo Barrios University">
                 Universidad Gerardo Barrios
               </small>
             </div>
           </div>
 
           <div class="recommendation-text">
-            <p
-              data-es='"Recomiendo ampliamente a Nahun Martínez por su dedicación, responsabilidad y compromiso constante en sus actividades y proyectos académicos."'
-              data-en='"I highly recommend Nahun Martínez for his dedication, responsibility, and constant commitment in his academic activities and projects."'
-            >
+            <p data-es='"Recomiendo ampliamente a Nahun Martínez por su dedicación, responsabilidad y compromiso constante en sus actividades y proyectos académicos."'
+              data-en='"I highly recommend Nahun Martínez for his dedication, responsibility, and constant commitment in his academic activities and projects."'>
               "Recomiendo ampliamente a Nahun Martínez por su dedicación,
               responsabilidad y compromiso constante en sus actividades y
               proyectos académicos."
             </p>
-            <p
-              data-es='"Ha demostrado excelentes habilidades para el trabajo en equipo, colaboración efectiva y una actitud respetuosa hacia docentes y compañeros."'
-              data-en='"He has demonstrated excellent teamwork skills, effective collaboration, and a respectful attitude toward professors and peers."'
-            >
+            <p data-es='"Ha demostrado excelentes habilidades para el trabajo en equipo, colaboración efectiva y una actitud respetuosa hacia docentes y compañeros."'
+              data-en='"He has demonstrated excellent teamwork skills, effective collaboration, and a respectful attitude toward professors and peers."'>
               "Ha demostrado excelentes habilidades para el trabajo en equipo,
               colaboración efectiva y una actitud respetuosa hacia docentes y
               compañeros."
             </p>
-            <p
-              data-es='"Además de sus competencias técnicas, destaca por su pensamiento estratégico, habilidades sociales y capacidad para afrontar desafíos con una actitud proactiva y de superación continua."'
-              data-en='"In addition to his technical skills, he stands out for his strategic thinking, social skills, and ability to face challenges with a proactive attitude and continuous self-improvement."'
-            >
+            <p data-es='"Además de sus competencias técnicas, destaca por su pensamiento estratégico, habilidades sociales y capacidad para afrontar desafíos con una actitud proactiva y de superación continua."'
+              data-en='"In addition to his technical skills, he stands out for his strategic thinking, social skills, and ability to face challenges with a proactive attitude and continuous self-improvement."'>
               "Además de sus competencias técnicas, destaca por su pensamiento
               estratégico, habilidades sociales y capacidad para afrontar
               desafíos con una actitud proactiva y de superación continua."
@@ -555,25 +456,13 @@
           </div>
 
           <div class="recommendation-footer">
-            <span
-              class="recommendation-badge"
-              data-es="REFERENCIA PROFESIONAL"
-              data-en="PROFESSIONAL REFERENCE"
-            >
+            <span class="recommendation-badge" data-es="REFERENCIA PROFESIONAL" data-en="PROFESSIONAL REFERENCE">
               PROFESSIONAL REFERENCE
             </span>
-            <span
-              class="recommendation-badge"
-              data-es="TRABAJO EN EQUIPO"
-              data-en="TEAMWORK"
-            >
+            <span class="recommendation-badge" data-es="TRABAJO EN EQUIPO" data-en="TEAMWORK">
               TEAMWORK
             </span>
-            <span
-              class="recommendation-badge"
-              data-es="VERIFICADO"
-              data-en="VERIFIED"
-            >
+            <span class="recommendation-badge" data-es="VERIFICADO" data-en="VERIFIED">
               VERIFIED
             </span>
           </div>
@@ -594,42 +483,31 @@
             <img src="images/gilberto.webp" alt="Gilberto Lizama" />
             <div class="recommendation-info">
               <h3>Gilberto Lizama</h3>
-              <span
-                data-es="Desarrollador de Software Junior"
-                data-en="Junior Software Developer"
-              >
+              <span data-es="Desarrollador de Software Junior" data-en="Junior Software Developer">
                 Desarrollador de Software Junior
               </span>
-              <small
-                data-es="Ingeniería en Sistemas y Redes Informáticas"
-                data-en="Systems Engineering and Computer Networks"
-              >
+              <small data-es="Ingeniería en Sistemas y Redes Informáticas"
+                data-en="Systems Engineering and Computer Networks">
                 Ingeniería en Sistemas y Redes Informáticas
               </small>
             </div>
           </div>
 
           <div class="recommendation-text">
-            <p
-              data-es='"Durante el tiempo que trabajamos juntos, Nahun demostró ser una persona organizada, confiable y orientada a la resolución de problemas."'
-              data-en='"During the time we worked together, Nahun proved to be an organized, reliable, and problem-solving oriented person."'
-            >
+            <p data-es='"Durante el tiempo que trabajamos juntos, Nahun demostró ser una persona organizada, confiable y orientada a la resolución de problemas."'
+              data-en='"During the time we worked together, Nahun proved to be an organized, reliable, and problem-solving oriented person."'>
               "Durante el tiempo que trabajamos juntos, Nahun demostró ser una
               persona organizada, confiable y orientada a la resolución de
               problemas."
             </p>
-            <p
-              data-es='"Destaca por afrontar los desafíos con profesionalismo, determinación y una excelente capacidad de comunicación con compañeros y clientes."'
-              data-en='"He stands out for facing challenges with professionalism, determination, and excellent communication skills with peers and clients."'
-            >
+            <p data-es='"Destaca por afrontar los desafíos con profesionalismo, determinación y una excelente capacidad de comunicación con compañeros y clientes."'
+              data-en='"He stands out for facing challenges with professionalism, determination, and excellent communication skills with peers and clients."'>
               "Destaca por afrontar los desafíos con profesionalismo,
               determinación y una excelente capacidad de comunicación con
               compañeros y clientes."
             </p>
-            <p
-              data-es='"Estoy seguro de que aportará valor, dedicación y excelentes resultados en cualquier organización o proyecto del que forme parte."'
-              data-en='"I am confident he will bring value, dedication, and excellent results to any organization or project he is part of."'
-            >
+            <p data-es='"Estoy seguro de que aportará valor, dedicación y excelentes resultados en cualquier organización o proyecto del que forme parte."'
+              data-en='"I am confident he will bring value, dedication, and excellent results to any organization or project he is part of."'>
               "Estoy seguro de que aportará valor, dedicación y excelentes
               resultados en cualquier organización o proyecto del que forme
               parte."
@@ -637,25 +515,13 @@
           </div>
 
           <div class="recommendation-footer">
-            <span
-              class="recommendation-badge"
-              data-es="DESARROLLO DE SOFTWARE"
-              data-en="SOFTWARE DEVELOPMENT"
-            >
+            <span class="recommendation-badge" data-es="DESARROLLO DE SOFTWARE" data-en="SOFTWARE DEVELOPMENT">
               SOFTWARE DEVELOPMENT
             </span>
-            <span
-              class="recommendation-badge"
-              data-es="RESOLUCIÓN DE PROBLEMAS"
-              data-en="PROBLEM SOLVING"
-            >
+            <span class="recommendation-badge" data-es="RESOLUCIÓN DE PROBLEMAS" data-en="PROBLEM SOLVING">
               PROBLEM SOLVING
             </span>
-            <span
-              class="recommendation-badge"
-              data-es="VERIFICADO"
-              data-en="VERIFIED"
-            >
+            <span class="recommendation-badge" data-es="VERIFICADO" data-en="VERIFIED">
               VERIFIED
             </span>
           </div>
@@ -673,48 +539,34 @@
           </div>
 
           <div class="recommendation-profile">
-            <img
-              src="images/torres.webp"
-              alt="Oscar Roberto Torres Rodríguez"
-            />
+            <img src="images/torres.webp" alt="Oscar Roberto Torres Rodríguez" />
             <div class="recommendation-info">
               <h3>Oscar Roberto Torres Rodríguez</h3>
-              <span
-                data-es="Licenciado en Computación"
-                data-en="Bachelor's Degree in Computer Science"
-              >
+              <span data-es="Licenciado en Computación" data-en="Bachelor's Degree in Computer Science">
                 Licenciado en Computación
               </span>
-              <small
-                data-es="Docente de la Facultad de Ciencias y Tecnologías"
-                data-en="Professor at the Faculty of Sciences and Technologies"
-              >
+              <small data-es="Docente de la Facultad de Ciencias y Tecnologías"
+                data-en="Professor at the Faculty of Sciences and Technologies">
                 Docente de la Facultad de Ciencias y Tecnologías
               </small>
             </div>
           </div>
 
           <div class="recommendation-text">
-            <p
-              data-es='"Nahun Ezequiel Martínez Argueta ha demostrado ser una persona de excelente conducta, comprometida con su formación académica y con una destacada disposición para el aprendizaje continuo."'
-              data-en='"Nahun Ezequiel Martínez Argueta has proven to be a person of excellent conduct, committed to his academic training and with an outstanding willingness for continuous learning."'
-            >
+            <p data-es='"Nahun Ezequiel Martínez Argueta ha demostrado ser una persona de excelente conducta, comprometida con su formación académica y con una destacada disposición para el aprendizaje continuo."'
+              data-en='"Nahun Ezequiel Martínez Argueta has proven to be a person of excellent conduct, committed to his academic training and with an outstanding willingness for continuous learning."'>
               "Nahun Ezequiel Martínez Argueta ha demostrado ser una persona de
               excelente conducta, comprometida con su formación académica y con
               una destacada disposición para el aprendizaje continuo."
             </p>
-            <p
-              data-es='"Se caracteriza por ser responsable, honrado e íntegro en cada una de sus acciones, manteniendo siempre una actitud profesional y colaborativa con quienes le rodean."'
-              data-en='"He is characterized by being responsible, honest, and of integrity in all his actions, always maintaining a professional and collaborative attitude with those around him."'
-            >
+            <p data-es='"Se caracteriza por ser responsable, honrado e íntegro en cada una de sus acciones, manteniendo siempre una actitud profesional y colaborativa con quienes le rodean."'
+              data-en='"He is characterized by being responsible, honest, and of integrity in all his actions, always maintaining a professional and collaborative attitude with those around him."'>
               "Se caracteriza por ser responsable, honrado e íntegro en cada una
               de sus acciones, manteniendo siempre una actitud profesional y
               colaborativa con quienes le rodean."
             </p>
-            <p
-              data-es='"Además, destaca por su voluntad de compartir conocimientos y aportar al desarrollo tecnológico y social, demostrando valores que lo convierten en un profesional con gran potencial."'
-              data-en='"He also stands out for his willingness to share knowledge and contribute to technological and social development, demonstrating values that make him a professional with great potential."'
-            >
+            <p data-es='"Además, destaca por su voluntad de compartir conocimientos y aportar al desarrollo tecnológico y social, demostrando valores que lo convierten en un profesional con gran potencial."'
+              data-en='"He also stands out for his willingness to share knowledge and contribute to technological and social development, demonstrating values that make him a professional with great potential."'>
               "Además, destaca por su voluntad de compartir conocimientos y
               aportar al desarrollo tecnológico y social, demostrando valores
               que lo convierten en un profesional con gran potencial."
@@ -722,374 +574,248 @@
           </div>
 
           <div class="recommendation-footer">
-            <span
-              class="recommendation-badge"
-              data-es="EXCELENCIA ACADÉMICA"
-              data-en="ACADEMIC EXCELLENCE"
-            >
+            <span class="recommendation-badge" data-es="EXCELENCIA ACADÉMICA" data-en="ACADEMIC EXCELLENCE">
               ACADEMIC EXCELLENCE
             </span>
-            <span
-              class="recommendation-badge"
-              data-es="LIDERAZGO"
-              data-en="LEADERSHIP"
-            >
+            <span class="recommendation-badge" data-es="LIDERAZGO" data-en="LEADERSHIP">
               LEADERSHIP
             </span>
-            <span
-              class="recommendation-badge"
-              data-es="VERIFICADO"
-              data-en="VERIFIED"
-            >
+            <span class="recommendation-badge" data-es="VERIFICADO" data-en="VERIFIED">
               VERIFIED
             </span>
           </div>
         </div>
       </div>
-    </section>
-    <!-- ============================================================
+  </section>
+  <!-- ============================================================
          5. HABILIDADES TÉCNICAS
          ============================================================ -->
-    <div class="skills-wrapper">
-      <!-- HABILIDADES -->
-      <section class="skills" id="habilidades">
-        <h2 data-es="Habilidades técnicas" data-en="Technical skills">
-          Habilidades técnicas
-        </h2>
+  <div class="skills-wrapper">
+    <!-- HABILIDADES -->
+    <section class="skills" id="habilidades">
+      <h2 data-es="Habilidades técnicas" data-en="Technical skills">
+        Habilidades técnicas
+      </h2>
 
-        <div class="skills-container">
-          <span class="skill-tag">Redes</span>
-          <span class="skill-tag">Js</span>
-          <span class="skill-tag">Robótica</span>
-          <span class="skill-tag">PHP</span>
-          <span class="skill-tag">Python</span>
-        </div>
-      </section>
+      <div class="skills-container">
+        <span class="skill-tag">Redes</span>
+        <span class="skill-tag">Js</span>
+        <span class="skill-tag">Robótica</span>
+        <span class="skill-tag">PHP</span>
+        <span class="skill-tag">Python</span>
+      </div>
+    </section>
 
-      <!-- ============================================================
+    <!-- ============================================================
          6. HABILIDADES BLANDAS
          ============================================================ -->
-      <!-- HABILIDADES BLANDAS -->
-      <section class="soft-skills">
-        <h2 data-es="Habilidades blandas" data-en="Soft skills">
-          Habilidades blandas
-        </h2>
+    <!-- HABILIDADES BLANDAS -->
+    <section class="soft-skills">
+      <h2 data-es="Habilidades blandas" data-en="Soft skills">
+        Habilidades blandas
+      </h2>
 
-        <div class="skills-container">
-          <span
-            class="skill-tag"
-            data-es="Resolución de problemas"
-            data-en="Problem solving"
-            >Resolución de problemas</span
-          >
-          <span
-            class="skill-tag"
-            data-es="Pensamiento lógico"
-            data-en="Logical thinking"
-            >Pensamiento lógico</span
-          >
-          <span class="skill-tag" data-es="Trabajo en equipo" data-en="Teamwork"
-            >Trabajo en equipo</span
-          >
-          <span
-            class="skill-tag"
-            data-es="Comunicación técnica"
-            data-en="Technical communication"
-            >Comunicación técnica</span
-          >
-          <span
-            class="skill-tag"
-            data-es="Aprendizaje autónomo"
-            data-en="Self-learning"
-            >Aprendizaje autónomo</span
-          >
-          <span
-            class="skill-tag"
-            data-es="Adaptabilidad tecnológica"
-            data-en="Tech adaptability"
-            >Adaptabilidad tecnológica</span
-          >
-        </div>
-      </section>
-    </div>
+      <div class="skills-container">
+        <span class="skill-tag" data-es="Resolución de problemas" data-en="Problem solving">Resolución de
+          problemas</span>
+        <span class="skill-tag" data-es="Pensamiento lógico" data-en="Logical thinking">Pensamiento lógico</span>
+        <span class="skill-tag" data-es="Trabajo en equipo" data-en="Teamwork">Trabajo en equipo</span>
+        <span class="skill-tag" data-es="Comunicación técnica" data-en="Technical communication">Comunicación
+          técnica</span>
+        <span class="skill-tag" data-es="Aprendizaje autónomo" data-en="Self-learning">Aprendizaje autónomo</span>
+        <span class="skill-tag" data-es="Adaptabilidad tecnológica" data-en="Tech adaptability">Adaptabilidad
+          tecnológica</span>
+      </div>
+    </section>
 
-    <!-- ============================================================
+    <!-- HABILIDADES de emprendimiento -->
+    <section class="skills" id="habilidades">
+      <h2 data-es="Habilidades de Emprendimiento" data-en="Entrepreneurship skills">
+        Habilidades de Emprendimiento
+      </h2>
+
+      <div class="skills-container">
+        <span class="skill-tag" data-es="Adaptabilidad" data-en="Adaptability">Adaptabilidad</span>
+        <span class="skill-tag" data-es="Soporte y asesoría técnica" data-en="Technical support and advisory">Soporte y
+          asesoría técnica</span>
+        <span class="skill-tag" data-es="Trabajo en equipo" data-en="Teamwork">Trabajo en equipo</span>
+        <span class="skill-tag" data-es="Comunicación efectiva" data-en="Effective communication">Comunicación
+          efectiva</span>
+      </div>
+    </section>
+
+
+  </div>
+
+  <!-- ============================================================
          7. FOOTER  ← id="contacto" movido aquí ✅
          ============================================================ -->
-    <footer class="footer" id="contacto">
-      <div class="footer-bg"></div>
+  <footer class="footer" id="contacto">
+    <div class="footer-bg"></div>
 
-      <div class="footer-content">
-        <div class="footer-logo">
-          <img src="images/nahun-logo.webp" alt="Logo" />
-        </div>
-
-        <div class="footer-line-container">
-          <div class="footer-line"></div>
-
-          <div class="footer-social">
-            <a href="https://github.com/Naquielrayne74" target="_blank">
-              <i class="fa-brands fa-github"></i>
-            </a>
-            <a
-              href="https://www.linkedin.com/in/nahun-martinez-a95b923b5/"
-              target="_blank"
-            >
-              <i class="fa-brands fa-linkedin-in"></i>
-            </a>
-            <a href="#" id="btnAbrirFormFooter">
-              <i class="fa-solid fa-envelope"></i>
-            </a>
-            <a
-              href="https://www.facebook.com/share/1B7gFWPcFo/"
-              target="_blank"
-            >
-              <i class="fa-brands fa-facebook-f"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- MODAL CONTACTO -->
-        <div class="contact-modal" id="contactModal">
-          <div class="contact-modal-inner">
-            <div class="contact-modal-top">
-              <span data-es="FORMULARIO DE CONTACTO" data-en="CONTACT FORM"
-                >FORMULARIO DE CONTACTO</span
-              >
-              <div class="contact-modal-close" id="contactModalClose">
-                <i class="fa-solid fa-xmark"></i>
-              </div>
-            </div>
-
-            <form id="contactoForm" novalidate autocomplete="off">
-              <input
-                class="campo-trampa"
-                type="text"
-                name="_gotcha"
-                tabindex="-1"
-                autocomplete="off"
-              />
-
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="nombre">
-                    <span data-es="Nombre" data-en="First name">Nombre</span>
-                    <span class="req">*</span>
-                  </label>
-                  <input
-                    type="text"
-                    id="nombre"
-                    name="nombre"
-                    placeholder="Tu nombre"
-                    data-placeholder-es="Tu nombre"
-                    data-placeholder-en="Your name"
-                    maxlength="60"
-                    required
-                  />
-                  <span
-                    class="campo-error"
-                    id="err-nombre"
-                    data-es="Ingresa tu nombre (solo letras)."
-                    data-en="Enter your name (letters only)."
-                    >Ingresa tu nombre (solo letras).</span
-                  >
-                </div>
-                <div class="form-group">
-                  <label for="apellido">
-                    <span data-es="Apellido" data-en="Last name">Apellido</span>
-                  </label>
-                  <input
-                    type="text"
-                    id="apellido"
-                    name="apellido"
-                    placeholder="Tu apellido"
-                    data-placeholder-es="Tu apellido"
-                    data-placeholder-en="Your last name"
-                    maxlength="60"
-                  />
-                  <span
-                    class="campo-error"
-                    id="err-apellido"
-                    data-es="Solo se permiten letras y espacios."
-                    data-en="Only letters and spaces are allowed."
-                    >Solo se permiten letras y espacios.</span
-                  >
-                </div>
-              </div>
-
-              <div class="form-group">
-                <label for="cf-email">
-                  <span data-es="Correo electrónico" data-en="Email address"
-                    >Correo electrónico</span
-                  >
-                  <span class="req">*</span>
-                </label>
-                <input
-                  type="email"
-                  id="cf-email"
-                  name="email"
-                  placeholder="correo@ejemplo.com"
-                  data-placeholder-es="correo@ejemplo.com"
-                  data-placeholder-en="email@example.com"
-                  maxlength="100"
-                  required
-                />
-                <span
-                  class="campo-error"
-                  id="err-email"
-                  data-es="Ingresa un correo válido."
-                  data-en="Enter a valid email address."
-                  >Ingresa un correo válido.</span
-                >
-              </div>
-
-              <div class="form-group">
-                <label for="asunto">
-                  <span data-es="Asunto" data-en="Subject">Asunto</span>
-                  <span class="req">*</span>
-                </label>
-                <select id="asunto" name="asunto" required>
-                  <option
-                    value=""
-                    data-es="— Selecciona un asunto —"
-                    data-en="— Select a subject —"
-                  >
-                    — Selecciona un asunto —
-                  </option>
-                  <option
-                    value="Propuesta de trabajo"
-                    data-es="Propuesta de trabajo"
-                    data-en="Job proposal"
-                  >
-                    Propuesta de trabajo
-                  </option>
-                  <option
-                    value="Proyecto freelance"
-                    data-es="Proyecto freelance"
-                    data-en="Freelance project"
-                  >
-                    Proyecto freelance
-                  </option>
-                  <option
-                    value="Colaboración"
-                    data-es="Colaboración"
-                    data-en="Collaboration"
-                  >
-                    Colaboración
-                  </option>
-                  <option
-                    value="Consulta general"
-                    data-es="Consulta general"
-                    data-en="General inquiry"
-                  >
-                    Consulta general
-                  </option>
-                  <option value="Otro" data-es="Otro" data-en="Other">
-                    Otro
-                  </option>
-                </select>
-                <span
-                  class="campo-error"
-                  id="err-asunto"
-                  data-es="Por favor selecciona un asunto."
-                  data-en="Please select a subject."
-                  >Por favor selecciona un asunto.</span
-                >
-              </div>
-
-              <div class="form-group">
-                <label for="mensaje">
-                  <span data-es="Mensaje" data-en="Message">Mensaje</span>
-                  <span class="req">*</span>
-                </label>
-                <textarea
-                  id="mensaje"
-                  name="mensaje"
-                  placeholder="Cuéntame sobre tu proyecto..."
-                  data-placeholder-es="Cuéntame sobre tu proyecto..."
-                  data-placeholder-en="Tell me about your project..."
-                  maxlength="800"
-                  required
-                ></textarea>
-                <div class="char-count">
-                  <span id="charCount">0</span> / 800
-                </div>
-                <span
-                  class="campo-error"
-                  id="err-mensaje"
-                  data-es="El mensaje debe tener al menos 10 caracteres."
-                  data-en="Message must be at least 10 characters."
-                  >El mensaje debe tener al menos 10 caracteres.</span
-                >
-              </div>
-
-              <div class="check-group">
-                <input type="checkbox" id="politica" name="politica" required />
-                <label for="politica">
-                  <span
-                    data-es="He leído y acepto que mis datos serán utilizados únicamente para responder a este mensaje."
-                    data-en="I have read and agree that my data will be used solely to respond to this message."
-                    >He leído y acepto que mis datos serán utilizados únicamente
-                    para responder a este mensaje.</span
-                  >
-                </label>
-              </div>
-              <span
-                class="campo-error"
-                id="err-politica"
-                data-es="Debes aceptar la política de privacidad."
-                data-en="You must accept the privacy policy."
-                >Debes aceptar la política de privacidad.</span
-              >
-
-              <button type="submit" id="btnEnviar">
-                <i class="fa-solid fa-paper-plane"></i>
-                <span
-                  id="btnTxt"
-                  data-es="Enviar mensaje"
-                  data-en="Send message"
-                  >Enviar mensaje</span
-                >
-              </button>
-
-              <span
-                class="campo-error"
-                id="formErrorMsg"
-                data-es="Hubo un error al enviar. Por favor intenta de nuevo."
-                data-en="There was an error sending. Please try again."
-                >Hubo un error al enviar. Por favor intenta de nuevo.</span
-              >
-            </form>
-
-            <div class="form-success" id="formSuccess">
-              <i class="fa-solid fa-circle-check"></i>
-              <h4 data-es="¡Mensaje enviado!" data-en="Message sent!">
-                ¡Mensaje enviado!
-              </h4>
-              <p
-                data-es="Gracias por escribirme. Te responderé a la brevedad."
-                data-en="Thanks for reaching out. I'll get back to you shortly."
-              >
-                Gracias por escribirme. Te responderé a la brevedad.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <p
-          class="footer-copy"
-          data-es="© 2026 Nahun Martinez - Todos los derechos reservados"
-          data-en="© 2026 Nahun Martinez - All rights reserved"
-        >
-          © 2026 Nahun Martinez - Todos los derechos reservados
-        </p>
+    <div class="footer-content">
+      <div class="footer-logo">
+        <img src="images/nahun-logo.webp" alt="Logo" />
       </div>
-    </footer>
 
-    <!-- ============================================================
+      <div class="footer-line-container">
+        <div class="footer-line"></div>
+
+        <div class="footer-social">
+          <a href="https://github.com/Naquielrayne74" target="_blank">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/nahun-martinez-a95b923b5/" target="_blank">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="#" id="btnAbrirFormFooter">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+          <a href="https://www.facebook.com/share/1B7gFWPcFo/" target="_blank">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- MODAL CONTACTO -->
+      <div class="contact-modal" id="contactModal">
+        <div class="contact-modal-inner">
+          <div class="contact-modal-top">
+            <span data-es="FORMULARIO DE CONTACTO" data-en="CONTACT FORM">FORMULARIO DE CONTACTO</span>
+            <div class="contact-modal-close" id="contactModalClose">
+              <i class="fa-solid fa-xmark"></i>
+            </div>
+          </div>
+
+          <form id="contactoForm" novalidate autocomplete="off">
+            <input class="campo-trampa" type="text" name="_gotcha" tabindex="-1" autocomplete="off" />
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nombre">
+                  <span data-es="Nombre" data-en="First name">Nombre</span>
+                  <span class="req">*</span>
+                </label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" data-placeholder-es="Tu nombre"
+                  data-placeholder-en="Your name" maxlength="60" required />
+                <span class="campo-error" id="err-nombre" data-es="Ingresa tu nombre (solo letras)."
+                  data-en="Enter your name (letters only).">Ingresa tu nombre (solo letras).</span>
+              </div>
+              <div class="form-group">
+                <label for="apellido">
+                  <span data-es="Apellido" data-en="Last name">Apellido</span>
+                </label>
+                <input type="text" id="apellido" name="apellido" placeholder="Tu apellido"
+                  data-placeholder-es="Tu apellido" data-placeholder-en="Your last name" maxlength="60" />
+                <span class="campo-error" id="err-apellido" data-es="Solo se permiten letras y espacios."
+                  data-en="Only letters and spaces are allowed.">Solo se permiten letras y espacios.</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="cf-email">
+                <span data-es="Correo electrónico" data-en="Email address">Correo electrónico</span>
+                <span class="req">*</span>
+              </label>
+              <input type="email" id="cf-email" name="email" placeholder="correo@ejemplo.com"
+                data-placeholder-es="correo@ejemplo.com" data-placeholder-en="email@example.com" maxlength="100"
+                required />
+              <span class="campo-error" id="err-email" data-es="Ingresa un correo válido."
+                data-en="Enter a valid email address.">Ingresa un correo válido.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="asunto">
+                <span data-es="Asunto" data-en="Subject">Asunto</span>
+                <span class="req">*</span>
+              </label>
+              <select id="asunto" name="asunto" required>
+                <option value="" data-es="— Selecciona un asunto —" data-en="— Select a subject —">
+                  — Selecciona un asunto —
+                </option>
+                <option value="Propuesta de trabajo" data-es="Propuesta de trabajo" data-en="Job proposal">
+                  Propuesta de trabajo
+                </option>
+                <option value="Proyecto freelance" data-es="Proyecto freelance" data-en="Freelance project">
+                  Proyecto freelance
+                </option>
+                <option value="Colaboración" data-es="Colaboración" data-en="Collaboration">
+                  Colaboración
+                </option>
+                <option value="Consulta general" data-es="Consulta general" data-en="General inquiry">
+                  Consulta general
+                </option>
+                <option value="Otro" data-es="Otro" data-en="Other">
+                  Otro
+                </option>
+              </select>
+              <span class="campo-error" id="err-asunto" data-es="Por favor selecciona un asunto."
+                data-en="Please select a subject.">Por favor selecciona un asunto.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="mensaje">
+                <span data-es="Mensaje" data-en="Message">Mensaje</span>
+                <span class="req">*</span>
+              </label>
+              <textarea id="mensaje" name="mensaje" placeholder="Cuéntame sobre tu proyecto..."
+                data-placeholder-es="Cuéntame sobre tu proyecto..." data-placeholder-en="Tell me about your project..."
+                maxlength="800" required></textarea>
+              <div class="char-count">
+                <span id="charCount">0</span> / 800
+              </div>
+              <span class="campo-error" id="err-mensaje" data-es="El mensaje debe tener al menos 10 caracteres."
+                data-en="Message must be at least 10 characters.">El mensaje debe tener al menos 10 caracteres.</span>
+            </div>
+
+            <div class="check-group">
+              <input type="checkbox" id="politica" name="politica" required />
+              <label for="politica">
+                <span
+                  data-es="He leído y acepto que mis datos serán utilizados únicamente para responder a este mensaje."
+                  data-en="I have read and agree that my data will be used solely to respond to this message.">He leído
+                  y acepto que mis datos serán utilizados únicamente
+                  para responder a este mensaje.</span>
+              </label>
+            </div>
+            <span class="campo-error" id="err-politica" data-es="Debes aceptar la política de privacidad."
+              data-en="You must accept the privacy policy.">Debes aceptar la política de privacidad.</span>
+
+            <button type="submit" id="btnEnviar">
+              <i class="fa-solid fa-paper-plane"></i>
+              <span id="btnTxt" data-es="Enviar mensaje" data-en="Send message">Enviar mensaje</span>
+            </button>
+
+            <span class="campo-error" id="formErrorMsg" data-es="Hubo un error al enviar. Por favor intenta de nuevo."
+              data-en="There was an error sending. Please try again.">Hubo un error al enviar. Por favor intenta de
+              nuevo.</span>
+          </form>
+
+          <div class="form-success" id="formSuccess">
+            <i class="fa-solid fa-circle-check"></i>
+            <h4 data-es="¡Mensaje enviado!" data-en="Message sent!">
+              ¡Mensaje enviado!
+            </h4>
+            <p data-es="Gracias por escribirme. Te responderé a la brevedad."
+              data-en="Thanks for reaching out. I'll get back to you shortly.">
+              Gracias por escribirme. Te responderé a la brevedad.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <p class="footer-copy" data-es="© 2026 Nahun Martinez - Todos los derechos reservados"
+        data-en="© 2026 Nahun Martinez - All rights reserved">
+        © 2026 Nahun Martinez - Todos los derechos reservados
+      </p>
+    </div>
+  </footer>
+
+  <!-- ============================================================
          SCRIPTS (siempre al final del body)
          ============================================================ -->
-    <script src="idioma.js"></script>
-    <script src="script.js"></script>
-  </body>
+  <script src="idioma.js"></script>
+  <script src="script.js"></script>
+</body>
+
 </html>

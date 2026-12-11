@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SViaje | Proyecto</title>
+
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+    <!-- BOTÓN -->
+    <a href="../../index.html" class="btn-back" data-es="⬅ Volver" data-en="⬅ Back">⬅ Volver</a>
+
+    <div class="container">
+        <!-- HEADER -->
+        <h1>SViaje</h1>
+
+        <p class="subtitle" data-es="Aplicación móvil de turismo gamificado en El Salvador"
+            data-en="Gamified tourism mobile app in El Salvador">
+            Aplicación móvil de turismo gamificado en El Salvador
+        </p>
+
+        <!-- DESCRIPCIÓN -->
+        <div class="description">
+            <p data-es="SViaje es una aplicación móvil que convierte los paseos por El Salvador en una aventura. En el camino aparecen cofres sorpresa que se desbloquean al llegar a ellos, entregando mapas secretos de sitios poco conocidos, XP, monedas y coleccionables."
+                data-en="SViaje is a mobile app that turns trips around El Salvador into an adventure. Along the way, surprise chests appear and unlock when you reach them, giving secret maps to lesser-known places, XP, coins, and collectibles.">
+                SViaje es una aplicación móvil que convierte los paseos por El
+                Salvador en una aventura. En el camino aparecen cofres sorpresa que se
+                desbloquean al llegar a ellos, entregando mapas secretos de sitios
+                poco conocidos, XP, monedas y coleccionables.
+            </p>
+
+            <!-- TODO: cambia por el rol real de Nahún en el proyecto -->
+            <div class="role" data-es="📱 Backend" data-en="📱 Backend">
+                📱 Backend
+            </div>
+
+            <!-- TODO: describe lo que hizo Nahún -->
+            <p data-es="Los usuarios pueden subir de nivel, coleccionar marcos, fondos y stickers para su perfil, competir en el ranking y obtener cupones en locales afiliados. También pueden reservar tours, transporte y guías."
+                data-en="Users can level up, collect frames, backgrounds, and stickers for their profile, compete on the leaderboard, and get coupons at partner businesses. They can also book tours, transportation, and guides.">
+                Los usuarios pueden subir de nivel, coleccionar marcos, fondos y
+                stickers para su perfil, competir en el ranking y obtener cupones en
+                locales afiliados. También pueden reservar tours, transporte y guías.
+            </p>
+        </div>
+
+        <!-- SECCIÓN 1: DISEÑO EN FIGMA (imagen horizontal normal) -->
+        <div class="section">
+            <h3 class="section-title" data-es="🎨 Diseño en Figma" data-en="🎨 Figma design">
+                🎨 Diseño en Figma
+            </h3>
+
+            <img src="img-figma-sviaje.png" alt="Diseño de SViaje en Figma" />
+
+            <p data-es="Prototipo y flujo de pantallas de la aplicación diseñados en Figma."
+                data-en="App prototype and screen flow designed in Figma.">
+                Prototipo y flujo de pantallas de la aplicación diseñados en Figma.
+            </p>
+        </div>
+
+        <!-- SECCIÓN 2: BIENVENIDA (tipo celular) -->
+        <div class="section section-celular">
+            <h3 class="section-title" data-es="🚀 Pantallas de bienvenida" data-en="🚀 Onboarding screens">
+                🚀 Pantallas de bienvenida
+            </h3>
+
+            <div class="phone-grid">
+                <img src="splash.jpg" alt="Pantalla de inicio de SViaje" />
+                <img src="titulo.jpg" alt="Pantalla de título de SViaje" />
+                <img src="subt.jpg" alt="Pantalla de introducción de SViaje" />
+                <img src="bulet-point.jpg" alt="Pantalla de beneficios de SViaje" />
+            </div>
+
+            <p data-es="Recorrido inicial que presenta la app y sus beneficios al usuario."
+                data-en="Onboarding flow that introduces the app and its benefits to the user.">
+                Recorrido inicial que presenta la app y sus beneficios al usuario.
+            </p>
+        </div>
+
+        <!-- SECCIÓN 3: MODO INVITADO (tipo celular) -->
+        <div class="section section-celular">
+            <h3 class="section-title" data-es="🗺️ Modo invitado" data-en="🗺️ Guest mode">
+                🗺️ Modo invitado
+            </h3>
+
+            <div class="phone-grid">
+                <img src="invitado-mapa.jpg" alt="Mapa en modo invitado" />
+                <img src="invitado-perfil.jpg" alt="Perfil en modo invitado" />
+                <img src="invitado-tienda.jpg" alt="Tienda en modo invitado" />
+                <img src="ranking-invitado.jpg" alt="Ranking en modo invitado" />
+            </div>
+
+            <p data-es="Mapa con cofres, perfil, tienda de coleccionables y ranking de viajeros."
+                data-en="Map with chests, profile, collectibles shop, and traveler leaderboard.">
+                Mapa con cofres, perfil, tienda de coleccionables y ranking de
+                viajeros.
+            </p>
+        </div>
+    </div>
+
+    <!-- MODAL de imagen en grande -->
+    <div class="modal" id="modal">
+        <span class="close" id="closeModal">×</span>
+        <img id="modalImg" src="" alt="preview" />
+    </div>
+
+    <footer class="footer">
+        <div class="footer-bg"></div>
+
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="../../images/nahun-blanco.webp" alt="Logo" />
+            </div>
+
+            <div class="footer-line-container">
+                <div class="footer-social">
+                    <a href="https://github.com/Naquielrayne74" target="_blank">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/nahun-martinez-a95b923b5/" target="_blank">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="mailto:nahunmartinez7692@gmail.com">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+
+                    <a href="https://www.facebook.com/share/1B7gFWPcFo/" target="_blank">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                </div>
+            </div>
+
+            <p class="footer-copy" data-es="© 2026 Nahun Martinez - Todos los derechos reservados"
+                data-en="© 2026 Nahun Martinez - All rights reserved">
+                © 2026 Nahun Martinez - Todos los derechos reservados
+            </p>
+        </div>
+    </footer>
+
+    <!-- IDIOMA -->
+    <script src="../../idioma.js"></script>
+    <script src="../../script.js"></script>
+</body>
+
+</html>
